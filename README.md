@@ -1,5 +1,17 @@
 # Cellwise MCP Example
 
+> **⚡ Looking for the Pro version?**
+> 
+> This is the **open-source lite** version. For production use, check out 
+> **[Cellwise AI](https://cellwise-ai.vercel.app)** with:
+> - 🚀 10x faster (Redis + BullMQ queue)
+> - 💰 60% cost savings (smart caching)
+> - 📊 Web dashboard (no code required)
+> - 👥 Team management (API keys, usage tracking)
+> - 🆓 **200 free analyses/day** - No credit card required
+> 
+> **Start free trial →** https://cellwise-ai.vercel.app
+
 A minimal MCP (Model Context Protocol) server for batch text analysis with LLMs. Supports any OpenAI-compatible API endpoint.
 
 ## Features
@@ -11,6 +23,23 @@ A minimal MCP (Model Context Protocol) server for batch text analysis with LLMs.
 - ✅ **Progress tracking**
 - ✅ **Error isolation and retry**
 - ✅ **MCP protocol compatible**
+
+---
+
+## Open-Source vs Pro
+
+| Feature | Open-Source | **[Cellwise AI Pro](https://cellwise-ai.vercel.app)** |
+|---------|-------------|---------------------|
+| **Processing** | Sequential | Parallel (10x faster) |
+| **Caching** | Memory only | Redis (persistent, 60% cost savings) |
+| **Queue System** | ❌ | ✅ BullMQ job queue |
+| **Web Dashboard** | ❌ | ✅ Real-time progress + export |
+| **Team Management** | ❌ | ✅ API keys, quotas, billing |
+| **Daily Free Quota** | N/A | ✅ 200 analyses/day free |
+| **Support** | Community | Priority 24/7 |
+| **Price** | Free | From $49/mo (or free tier) |
+
+> **Need production-ready performance?** → [Start free at Cellwise AI](https://cellwise-ai.vercel.app)
 
 ---
 
